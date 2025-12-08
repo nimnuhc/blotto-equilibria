@@ -131,7 +131,7 @@ def enumerate_distinct_equilibria(P, num_runs=200, eps_obj=1e-6, prob_tol=1e-2):
     return eqs
 
 
-def print_equilibria(eq_list, strategies, min_prob=1e-2):
+def print_equilibria(eq_list, strategies, min_prob=1e-5):
     print(f"Number of distinct equilibria: {len(eq_list)}")
     for k, eq in enumerate(eq_list, start=1):
         p_star = eq["p"]
